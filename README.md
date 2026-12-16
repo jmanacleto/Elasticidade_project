@@ -1,63 +1,32 @@
-# Elasticidade de Preço e Share — Análise de Dados
+> *English README for recruiters & ATS — Análise exploratória de elasticidade de preço e market share.*
 
-Este projeto realiza uma análise exploratória e visual da elasticidade de preço em relação ao share de mercado para produtos de consumo. O objetivo é entender como variáveis como preço médio, vendas e índice de preço influenciam o comportamento do consumidor em diferentes regiões.
+# Price Elasticity & Market Share Exploratory Analysis
 
-## 🔍 Objetivos
+An exploratory and visual data analysis notebook (`main-elasticidade1.ipynb`) examining how average price, sales volume, and price index relate to market share across regions, products, and time periods.
 
-* Explorar a base de dados de vendas por região, produto e período.
-* Identificar correlações entre preço, share e volume de vendas.
-* Gerar visualizações que apoiem a compreensão do comportamento do mercado.
-* Comparar a distribuição das bases de treino e teste.
+---
 
-## 📁 Estrutura do Projeto
+## Problem
 
-* `main-elasticidade1.ipynb`: Notebook principal com toda a análise de dados e visualizações.
-* Arquivos de dados: `base_treino.xlsx` e `base_teste.xlsx` (necessários para execução local).
+Understanding price sensitivity across multiple regions and product lines requires checking distribution shifts, regional outliers, and temporal alignment between training and evaluation datasets before fitting pricing models.
 
-## 📊 Principais Análises
+## Solution & Scope
 
-* Estatísticas descritivas de colunas-chave (preço, vendas, share).
-* Boxplots e scatterplots por região para entender variações.
-* Matriz de correlação entre variáveis numéricas.
-* Análise temporal de variáveis como preço médio e share por produto.
-* Comparação entre bases de treino e teste (frequência e cobertura temporal).
+- **Descriptive & Distribution Analysis:** Summary statistics, regional boxplots, and scatterplots comparing average price against market share (sized by sales volume).
+- **Correlation & Temporal Checks:** Correlation matrix across numerical features and temporal coverage comparison between `base_para_elasticidades.xlsx` and `base_teste.xlsx`.
+- **Standardization:** Normalizes region names for consistent grouping.
 
-## 🛠️ Tecnologias Utilizadas
+## Stack
 
-* Python 3.x
-* Pandas
-* Matplotlib
-* Seaborn
-* Jupyter Notebook
+- **Python 3** · **Pandas** · **Matplotlib** · **Seaborn** · **openpyxl** · **Jupyter Notebook**
 
-## ▶️ Como Executar
+## How to Run
 
-1. Clone o repositório:
+```bash
+pip install pandas matplotlib seaborn openpyxl jupyter
+jupyter notebook main-elasticidade1.ipynb
+```
 
-   ```bash
-   git clone https://github.com/seu-usuario/seu-repositorio.git
-   cd seu-repositorio
-   ```
+## Honest Limitations
 
-2. Instale os pacotes necessários:
-
-   ```bash
-   pip install pandas matplotlib seaborn openpyxl
-   ```
-
-3. Coloque os arquivos `base_treino.xlsx` e `base_teste.xlsx` na raiz do projeto (ou ajuste os caminhos no notebook).
-
-4. Execute o notebook `main-elasticidade1.ipynb` com Jupyter ou VSCode.
-
-## 📈 Exemplos de Visualizações
-
-* Distribuição de vendas por região
-* Relação entre preço médio e share com tamanho proporcional às vendas
-* Correlação entre variáveis principais
-* Comparação da cobertura temporal entre bases
-
-## 📌 Observações
-
-* O notebook ignora avisos de execução para melhor visualização.
-* Os nomes de regiões são padronizados para melhor agrupamento.
-* As análises são automatizadas com funções modulares para fácil reaproveitamento.
+- Exploratory notebook focused on visual diagnostics and data-split validation rather than a productionized pricing API or automated regression suite.
